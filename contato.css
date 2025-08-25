@@ -1,0 +1,110 @@
+/* usar em todos */
+@import url('https://fonts.googleapis.com/css2?family=Konkhmer+Sleokchher&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Questrial&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Konkhmer Sleokchher", system-ui;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+header {
+    background-color: #0f172a;
+}
+
+.container {
+    max-width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.logo img {
+    max-width: 120px;
+    height: 120px;
+}
+
+nav {
+    display: flex;
+    gap: 2em;
+}
+
+nav a {
+    color: white;
+    font-weight: 500;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: 0.4s;
+}
+
+nav a:hover {
+    color: #f7be23;
+    fill: #f7be23;
+}
+
+#btn_carrinho {
+    display: inline-block;
+    width: 32px;
+    fill: white;
+    transition: 0.4s;
+}
+
+#btn_carrinho:hover {
+    fill: #f7be23;
+}
+
+#check_carrinho {
+    position: absolute;
+    left: 93.3%;
+    width: 32px;
+    height: 32px;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 101;
+    top: 2.6%;
+}
+
+#check_carrinho:checked~aside {
+    right: 0;
+}
+
+#check_carrinho:checked {
+    left: 81.3%;
+}
+
+
+
+aside {
+    position: absolute;
+    position: fixed;
+    width: 400px;
+    height: 100vh;
+    background-color: #0f172a;
+    right: -400px;
+    transition: 0.4s;
+    z-index: 100;
+}
+
+#btnfechar_carrinho {
+    fill: white;
+    width: 10%;
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+#check_fechar {
+    position: absolute;
+    width: 35px;
+    height: 35px;
+    left: 81.2%;
+    top: 2.2%;
+    z-index: -1;
+}
+
+/* usar em todos */
+
